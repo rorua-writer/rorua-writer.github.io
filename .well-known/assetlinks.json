@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.meorupodo.phonetyping",
-    "sha256_cert_fingerprints": ["38:2D:3D:D5:7B:72:CF:81:2A:90:75:29:A4:63:4C:9B:2F:25:64:F4:DF:C7:71:80:75:97:C9:80:A3:6E:78:D3"]
+    "sha256_cert_fingerprints": [
+      "38:2D:3D:D5:7B:72:CF:81:2A:90:75:29:A4:63:4C:9B:2F:25:64:F4:DF:C7:71:80:75:97:C9:80:A3:6E:78:D3",
+      "47:AC:85:54:6A:A2:5A:3C:F5:9E:5A:1C:2A:F1:50:9E:8A:4A:9F:C7:AE:13:34:8D:F7:97:EF:27:7A:10:B1:96"
+    ]
   }
 }]
